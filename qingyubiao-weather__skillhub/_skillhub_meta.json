@@ -1,0 +1,15 @@
+{
+  "slug": "qingyubiao-weather",
+  "name": "晴雨表",
+  "version": "1.0.0",
+  "installedAt": 1795575271760,
+  "source": "skillhub",
+  "namespace": "clawhub_anmu14641",
+  "canonicalName": "@clawhub_anmu14641/qingyubiao-weather",
+  "iconSource": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png",
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "d:\\class\\PythonProject1\\core4\\07_多智能体架构\\qingyubiao-weather__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/c5e5faab-b8e1-489d-a489-8b56ffc52c07.png"
+}
